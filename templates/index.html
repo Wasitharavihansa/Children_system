@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Children List</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<h1>Children Records</h1>
+
+<a href="/add" class="btn">Add New Child</a>
+
+<table>
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Age</th>
+        <th>Grade</th>
+        <th>Email</th>
+    </tr>
+
+    {% for child in children %}
+    <tr>
+        <td>{{ child.StudentID }}</td>
+        <td>{{ child.Name }}</td>
+        <td>{{ child.Age }}</td>
+        <td>{{ child.Grade }}</td>
+        <td>{{ child.Email }}</td>
+    </tr>
+    {% endfor %}
+
+</table>
+
+</body>
+</html>
